@@ -19,10 +19,10 @@ I build connected systems, web experiences, and practical digital solutions with
 
 ## About Me
 
-- 🎓 Computer Systems student
+- 🎓 Computer Systems Graduate — Universitas Narotama Surabaya
 - 🤖 Building IoT projects with ESP32, Arduino, and Node-RED
-- 🌐 Developing responsive and user-friendly web applications
-- 🧗 Chairman of Mahapala Narotama Surabaya
+- 🌐 Developing responsive and user-friendly web applications with React & TypeScript
+- 🧗 Mahapala Narotama Surabaya
 - 💡 Interested in automation, smart systems, and real-world problem solving
 
 ## Tech Stack
@@ -35,15 +35,15 @@ I build connected systems, web experiences, and practical digital solutions with
 
 ## Featured Projects
 
+### [DigitalDesaHub](https://github.com/Fairus-24/DigitalDesaHub)
+
+Interactive digital village & UMKM dashboard platform built with TypeScript and React.  
+`TypeScript` `React` `Tailwind CSS`
+
 ### [NewsStreamHub](https://github.com/Fairus-24/NewsStreamHub)
 
 Real-time categorized news platform with search and article detail pages.  
-`React` `Tailwind CSS` `API`
-
-### [DigitalDesaHub](https://github.com/Fairus-24/DigitalDesaHub)
-
-Interactive digital village dashboard designed to present useful local information.  
-`JavaScript` `HTML` `CSS`
+`TypeScript` `React` `Tailwind CSS` `API`
 
 ### [ESP32 Telegram Bot](https://wokwi.com/projects/382081002120527873)
 
@@ -60,7 +60,7 @@ An IoT project for alerts and device control through Telegram messaging.
 
 </div>
 
-## Contribution Streak
+## GitHub Trophies
 
 <div align="center">
 
