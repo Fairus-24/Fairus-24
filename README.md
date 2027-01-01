@@ -1,4 +1,4 @@
-# Muhammad Fairus Fawas Afanza
+# Muhammad Fairus Fawas Afanza, S.Kom.
 
 **Embedded IoT & Full-Stack Web Engineer** · Surabaya, Indonesia
 
@@ -34,7 +34,7 @@ Computer Systems graduate focused on building reliable connected hardware system
 
 ### Background
 
-- **Education:** B.Sc. in Computer Systems — Universitas Narotama Surabaya
+- **Education:** S.Kom. in Computer Systems — Universitas Narotama Surabaya
 - **Community & Leadership:** Mahapala Narotama Surabaya · GitHub Developer Program Member
 - **Open to:** Software Engineering, IoT/Embedded Systems, and Full-Stack Web Engineering opportunities
 
