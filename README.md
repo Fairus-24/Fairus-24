@@ -1,82 +1,43 @@
-<div align="center">
+# Muhammad Fairus Fawas Afanza
 
-<img src="bannerV2.png" alt="Fairus — IoT, web development, and outdoor exploration" width="100%" />
+**Embedded IoT & Full-Stack Web Engineer** · Surabaya, Indonesia
 
-# Hi, I'm Fairus 👋
+Computer Systems graduate focused on building reliable connected hardware systems and modern full-stack web applications—from low-level ESP32 telemetry and BLE/MQTT protocols to production TypeScript, React, and Node.js platforms.
 
-**IoT Developer • Front-end Web Developer • Outdoor Enthusiast**
-
-I build connected systems, web experiences, and practical digital solutions with a passion for outdoor exploration.
-
-[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:admin@fairus.my.id)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-fairus-fawas-afanza/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00B0FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://fairus.my.id)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mufaza_ini_)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/muhammad-fairus-fawas-afanza/) &nbsp;·&nbsp; [Email](mailto:admin@fairus.my.id) &nbsp;·&nbsp; [GitHub](https://github.com/Fairus-24)
 
 ---
 
-## About Me
+### Engineering Focus
 
-- 🎓 Computer Systems Graduate — Universitas Narotama Surabaya
-- 🤖 Building IoT projects with ESP32, Arduino, and Node-RED
-- 🌐 Developing responsive and user-friendly web applications with React & TypeScript
-- 🧗 Mahapala Narotama Surabaya
-- 💡 Interested in automation, smart systems, and real-world problem solving
+| Domain | Core Stack & Protocols |
+| :--- | :--- |
+| **Embedded & IoT Systems** | `ESP32` `ESP-IDF (C/C++)` `Arduino` `MQTT (QoS 0/1)` `BLE / iBeacon` `INA226` `BMP280` `Node-RED` |
+| **Frontend Engineering** | `TypeScript` `React` `Vite` `Tailwind CSS` `Bootstrap 5` `PWA` `TensorFlow.js` |
+| **Backend & Data** | `Node.js` `Express` `PHP` `Laravel` `PostgreSQL` `MySQL` `Drizzle ORM` `Firebase` |
+| **Tooling & Workflow** | `Git` `GitHub Actions` `Linux` `REST API` `Docker` |
 
-## Tech Stack
+---
 
-<div align="center">
+### Selected Projects
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,ts,html,css,js,cpp,tailwind,git,github,firebase,figma,arduino,vscode" alt="React, Node.js, Express, TypeScript, HTML, CSS, JavaScript, C++, Tailwind CSS, Git, GitHub, Firebase, Figma, Arduino, and Visual Studio Code" />
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| **[DigitalDesaHub](https://github.com/Fairus-24/DigitalDesaHub)** | Digital village administration and local UMKM showcase platform. | `TypeScript` `React` `Tailwind CSS` |
+| **[esp32_ina226_bmp280](https://github.com/Fairus-24/esp32_ina226_bmp280)** | ESP-IDF v5.x thesis benchmark evaluating MQTT QoS 0/1 vs. HTTP POST latency, power draw, and packet delivery ratio. | `C` `ESP-IDF` `MQTT` `Python` |
+| **[ESP-BLE-smart-attendance](https://github.com/Fairus-24/ESP-BLE-smart-attendance)** | Automated BLE iBeacon attendance system with multi-layer anti-fraud validation. | `ESP32` `BLE` `Node.js` `PostgreSQL` |
+| **[Detect-Human-With-Cam-1.0](https://github.com/Fairus-24/Detect-Human-With-Cam-1.0)** | Real-time webcam face detection, landmark tracking, and recognition in the browser and Node.js. | `TypeScript` `TensorFlow.js` `face-api.js` |
+| **[IndonesiaNews](https://github.com/Fairus-24/IndonesiaNews)** | Full-stack modern Indonesian news portal with role-based management and Drizzle ORM. | `TypeScript` `React` `Express` `Drizzle` |
+| **[SampahBijak](https://github.com/Fairus-24/SampahBijak)** | Gamified waste-sorting and recycling web application with point redemption and dropbox locator. | `React` `JavaScript` |
 
-</div>
+---
 
-## Featured Projects
+### Background
 
-### [DigitalDesaHub](https://github.com/Fairus-24/DigitalDesaHub)
+- **Education:** B.Sc. in Computer Systems — Universitas Narotama Surabaya
+- **Community & Leadership:** Mahapala Narotama Surabaya · GitHub Developer Program Member
+- **Open to:** Software Engineering, IoT/Embedded Systems, and Full-Stack Web Engineering opportunities
 
-Interactive digital village & UMKM dashboard platform built with TypeScript and React.  
-`TypeScript` `React` `Tailwind CSS`
+---
 
-### [NewsStreamHub](https://github.com/Fairus-24/NewsStreamHub)
-
-Real-time categorized news platform with search and article detail pages.  
-`TypeScript` `React` `Tailwind CSS` `API`
-
-### [ESP32 Telegram Bot](https://wokwi.com/projects/382081002120527873)
-
-An IoT project for alerts and device control through Telegram messaging.  
-`ESP32` `Arduino` `Telegram Bot`
-
-## GitHub Overview
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fairus-24&theme=tokyonight" alt="Fairus's GitHub profile summary" width="100%" />
-
-<img src="https://streak-stats.demolab.com?user=Fairus-24&theme=tokyonight&hide_border=true" height="165" alt="Fairus's GitHub contribution streak" />
-
-</div>
-
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Fairus-24&theme=tokyonight&no-frame=true&row=1&column=6" alt="Fairus's GitHub trophies" width="100%" />
-
-</div>
-
-## Connect
-
-- **Email:** [admin@fairus.my.id](mailto:admin@fairus.my.id)
-- **LinkedIn:** [Muhammad Fairus Fawas Afanza](https://www.linkedin.com/in/muhammad-fairus-fawas-afanza/)
-- **Instagram:** [@mufaza_ini_](https://instagram.com/mufaza_ini_)
-- **Portfolio:** [fairus.my.id](https://fairus.my.id)
-
-<div align="center">
-
-![Profile views](https://komarev.com/ghpvc/?username=Fairus-24&label=Profile%20Views&color=0e75b6&style=flat)
-
-</div>
+<sub>Reach me directly at <a href="mailto:admin@fairus.my.id">admin@fairus.my.id</a> or connect via <a href="https://www.linkedin.com/in/muhammad-fairus-fawas-afanza/">LinkedIn</a>.</sub>
