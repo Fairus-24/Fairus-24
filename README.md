@@ -4,7 +4,7 @@
 
 Computer Systems graduate focused on building reliable connected hardware systems and modern full-stack web applications—from low-level ESP32 telemetry and BLE/MQTT protocols to production TypeScript, React, and Node.js platforms.
 
-[LinkedIn](https://www.linkedin.com/in/muhammad-fairus-fawas-afanza/) &nbsp;·&nbsp; [Email](mailto:admin@fairus.my.id) &nbsp;·&nbsp; [GitHub](https://github.com/Fairus-24)
+[LinkedIn](https://www.linkedin.com/in/muhammad-fairus-fawas-afanza-75a194228) &nbsp;·&nbsp; [npm](https://www.npmjs.com/~fairus-24) &nbsp;·&nbsp; [Email](mailto:admin@fairus.my.id) &nbsp;·&nbsp; [GitHub](https://github.com/Fairus-24)
 
 ---
 
@@ -40,4 +40,4 @@ Computer Systems graduate focused on building reliable connected hardware system
 
 ---
 
-<sub>Reach me directly at <a href="mailto:admin@fairus.my.id">admin@fairus.my.id</a> or connect via <a href="https://www.linkedin.com/in/muhammad-fairus-fawas-afanza/">LinkedIn</a>.</sub>
+<sub>Reach me directly at <a href="mailto:admin@fairus.my.id">admin@fairus.my.id</a> or connect via <a href="https://www.linkedin.com/in/muhammad-fairus-fawas-afanza-75a194228">LinkedIn</a>.</sub>
